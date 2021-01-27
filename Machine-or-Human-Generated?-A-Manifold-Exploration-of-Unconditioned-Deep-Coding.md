@@ -32,4 +32,29 @@ Notice that we can represent $p(x|w,\theta)$ by encoding the training corpus and
 ![](https://github.com/ArtificialSoftwareEngineering/ArtificialSoftwareEngineering/blob/master/unconditioned/pics/fig_1_deep_model.PNG)
 
 
+### Autoregressive Nets as Generative Models
 
+Autoregressive models (e.g. n-grams, LSTMs, or Transformers) attempt to learn the conditional probability distribution, P(x|y). If the training examples include the special Beginning of Sentence, BOS, token, you can then approximate the generative probability distribution, P(x), using an autoregressive net where the model is conditioned on P(x|BOS). Since BOS is common among all x in the training, you do not bias the model by introducing this special token when generating.
+
+
+[TransformerXL] Using standard Transformer Decoder where each token in the input is able to attend to previous tokens that come before it when doing predictions. Uses a special recurrence mechanism similar to an RNN  where Transformer XL segments the context into blocks and propagates past hidden states to the next segments
+
+[LSTM] Long Short-Term Memory networks modify the standard RNNs with the ability to forget old information and/or let in new information via specialized gated that are learned. This addition of gates allows for the LSTM to "remember" information for a lot longer than standard RNNs (Good article discussing it)
+
+[BPE explanation here]
+
+[GANs]
+
+Generative Adversarial Networks (GANs) were originally proposed to work with images. The use of these models has not been widely adopted with sequential (discrete) data. Multiple authors have proposed reinforcement-learning-based approaches to overcome the problem of gradient update coming from the nature of the data.
+
+There are two models involved in the construction of the used GAN. The generator model corresponds to an LSTM network, while the discriminator corresponds to a Convolutional-based model.
+
+This model is implemented based on the strategy present in SeqGAN (*insert cite). The proposed approach to overcome the limitation of passing the gradient from discriminator to generator is based on reinforcement learning (RL). The generator network acts like an RL agent where the obtained rewards come from the classification process performed by the discriminator component.
+
+The training process comprises two sub-training individual steps, one for each involved model.
+
+The training for the generator involves generating sequences with the current parameters. The generated snippets are then evaluated by the discriminator network and the output serves as a reward for the RL process.
+
+The training for the discriminator model includes a generation step, in which the generator agent produces a given amount of sequences (code snippets) which are then combined with a series of snippets coming from the real data. After the combination takes place, the discriminator is trained for a number of steps. This process helps to update the discriminator's weights.
+
+The two steps described above, are run for a number of epochs.
