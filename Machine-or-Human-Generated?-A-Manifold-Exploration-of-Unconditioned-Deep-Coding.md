@@ -5,4 +5,10 @@ Deep learning models have shown the capacity to model complex relationships and 
 
 Generative Statistical Modeling of source code has a wide range of use cases. Code completion can save developers time writing code. Optimal generative statistical models help uncover useful patterns in the data such as commonalities among buggy and non-buggy code or software application domains (useful for software product lines).
 
+We start with the question:L Are machines able to learn how to generate \textit{feasible} source code? By feasible we refer to syntactic correct and semantic similar to human-generated. 
+
 ## Deep Generative Coding
+
+We use deep generative theory, causal inference, information theory to model "Deep Generative Coding". Causal Inference provides the platform to formalize the methodology to interpret \textit{Deep Code Generators}. 
+
+
