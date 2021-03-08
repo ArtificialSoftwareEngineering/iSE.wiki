@@ -1,10 +1,11 @@
-Method re-constructions
-# Definition
+# Method Self-Organization or Re-construction
+Open-ended Code Self-Organization is a reconstruction function of methods using Generative Models.
+## Definition
 Reconstruction definition: give a context and assuming missing information from a system, the algorithm or procedure tries to recover the missing information by using statistical inference (generative models) and context information. 
 
 1 method ----> method! 
 
-# Methodology 
+## Methodology 
 1.  Take an original method and remove _g_ consecutive tokens from it. g is a number less than the number of tokens per method. 
 for i in list add(i) [1 bit] ---> for __ __ list add (i) [0.5 bit]
 * Different ways of inducing missing information:
