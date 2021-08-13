@@ -3,3 +3,7 @@ Artificial Code Generation. The ability to generate source code by interacting w
 # Causal Reinforcement Learning
 
 # Interpretability (NeuroEvolutionary Approach)
+
+## Neuroevolutionary Approaches
+
+## Self-Organization and Composability
