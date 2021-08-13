@@ -4,6 +4,8 @@ Artificial Code Generation. The ability to generate source code by interacting w
 
 # Interpretability (NeuroEvolutionary Approach)
 
+## Disentanglement (Representation)
+
 ## Neuroevolutionary Approaches
 
 ## Self-Organization and Composability
