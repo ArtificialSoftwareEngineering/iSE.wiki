@@ -7,6 +7,7 @@ Artificial Code Generation. The ability to generate source code by interacting w
 - YouTube Video [Interpretability](https://www.youtube.com/watch?v=0LIACHcxpHU)
 
 ## Disentanglement (Representation)
+- Footnotes NEURIPS [2019](https://towardsdatascience.com/disentangling-disentanglement-in-deep-learning-d405005c0741)
 
 ## Neuroevolutionary Approaches
 - Designing neural networks through neuroevolution [2019](https://www.nature.com/articles/s42256-018-0006-z/)
@@ -14,6 +15,8 @@ Artificial Code Generation. The ability to generate source code by interacting w
 - The Nature of Code: [Neuroevolution](https://www.youtube.com/watch?v=lu5ul7z4icQ&ab_channel=TheCodingTrain)
 
 ## Self-Organization and Composability
+- Self-Organization in multi-agent systems [2005](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/885911A815BE7E02E884B5BA8C038608/S0269888905000494a.pdf/selforganization_in_multiagent_systems.pdf)
+- Program Synthesis [2017](https://alexpolozov.com/blog/program-synthesis-2018/)
 
 # Complementary Material
 ### Deep Learning
