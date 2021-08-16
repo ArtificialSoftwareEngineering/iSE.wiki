@@ -1,4 +1,4 @@
-Artificial Code Generation. The ability to generate source code by interacting with the environment. We employ agent theory, causal inference, and deep learning to generate source code. 
+Artificial Code Generation. The ability to generate source code by interacting with the environment. We employ agent theory, causal inference, and deep learning to generate source code. Artificial Code Generation involves interpretability and representation. 
 
 # Causal Reinforcement Learning
 - CLR [Page](https://crl.causalai.net/)
